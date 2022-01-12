@@ -1,1 +1,1 @@
-2022 -- Arjun Raman, Captain of Westwood Speech
+2022 -- Arjun Raman, Captain of Westwood Extemporaneous Speaking
