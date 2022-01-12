@@ -10,7 +10,7 @@ Welcome to the Westwood Extemp Resource Page on Github!
 -----------------
 # Schedules and Bid Sheets
 
-[Block & Varsity Night Schedule] https://docs.google.com/spreadsheets/d/1ZeuOHka59kcqqweVUustsgawP4dTRiduOFHDqzMrGEA/edit#gid=0
+[Block & Varsity Night Schedule](https://docs.google.com/spreadsheets/d/1ZeuOHka59kcqqweVUustsgawP4dTRiduOFHDqzMrGEA/edit#gid=0)
 
 [Tournament Schedule](https://docs.google.com/spreadsheets/d/1IDVyZQWhAma4mL-cm-myRiEKZahWpq1qGZkTtU7xpW8/edit#gid=0)
 
