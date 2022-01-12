@@ -10,12 +10,13 @@ Welcome to the Westwood Extemp Resource Page on Github!
 -----------------
 # Schedules and Bid Sheets
 
-[Points and Bid Sheet](https://docs.google.com/spreadsheets/d/1JPk8vsn2JjrchG-xhLCNpFMlGi5o8gyQ-key7KIvgN4/edit)
+[Block & Varsity Night Schedule] https://docs.google.com/spreadsheets/d/1ZeuOHka59kcqqweVUustsgawP4dTRiduOFHDqzMrGEA/edit#gid=0
 
-[Tournament Schedule](https://docs.google.com/spreadsheets/d/1b0jmSzwo2B4eurFdiMK4QqrcyMgZkb9Euzw1kzYGrGI/edit#gid=750694010)
+[Tournament Schedule](https://docs.google.com/spreadsheets/d/1IDVyZQWhAma4mL-cm-myRiEKZahWpq1qGZkTtU7xpW8/edit#gid=0)
 
 [TFA Calendar](https://docs.google.com/document/d/1N5dgUmUMMRV3ARL6HPigtSV2doEpf-65KrmV2msgsXM/edit)
 
+[Points and Bid Sheet](https://docs.google.com/spreadsheets/d/1JPk8vsn2JjrchG-xhLCNpFMlGi5o8gyQ-key7KIvgN4/edit)
 
 -----------------
 # Sourcing and Sources
