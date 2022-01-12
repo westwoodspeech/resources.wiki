@@ -30,4 +30,6 @@ Welcome to the Westwood Extemp Resource Page on Github!
 
 [extempers.org](https://extempers.org/)
 
+[Bypass Paywalls](https://github.com/iamadamdev/bypass-paywalls-chrome)
+
 
