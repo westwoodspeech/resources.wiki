@@ -1,4 +1,4 @@
-Welcome to the Westwood Extemp Resource Page on Github!
+Welcome to the Westwood Speech Resource Page on Github!
 
 -----------------
 # Team Drives
