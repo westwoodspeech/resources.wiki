@@ -1,4 +1,4 @@
-Welcome to the Westwood Speech Resource Page on Github!
+![](file:///Users/arjunr/Downloads/Westwood%20Extemp%20--%20Which%20Tournament_%20Flowchart.png)Welcome to the Westwood Speech Resource Page on Github!
 
 -----------------
 # Team Drives
