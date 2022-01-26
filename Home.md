@@ -1,5 +1,11 @@
 Welcome to the Westwood Speech Resource Page on Github!
 
+----------------- 
+# Forms
+[Workshops Sign Up](https://forms.gle/Vkn87ZjoMCE6r3Xg6)
+
+[Anonymous Feedback Form](https://forms.gle/8tCjiAZX4bmYv7xg7)
+
 -----------------
 # Team Drives
 
